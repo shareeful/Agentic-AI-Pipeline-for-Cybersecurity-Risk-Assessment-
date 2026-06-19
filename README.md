@@ -39,8 +39,8 @@ This repository implements a complete hierarchical multi-agent system for automa
 ## Installation
 
 ```bash
-git clone <repository-url>
-cd ragagent-dummy
+git clone https://github.com/shareeful/Agentic-AI-Pipeline-for-Cybersecurity-Risk-Assessment-/
+cd Agentic-AI-Pipeline-for-Cybersecurity-Risk-Assessment-
 pip install -r requirements.txt
 ```
 
