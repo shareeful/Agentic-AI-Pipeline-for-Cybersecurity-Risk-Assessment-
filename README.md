@@ -180,8 +180,6 @@ main/
 ├── scripts/
 │   ├── build_knowledge_graph.py
 │   └── run_all_experiments.py
-├── results/
-│   └── figures/
 └── requirements.txt
 ```
 
