@@ -1,10 +1,6 @@
 # Hierarchical Agentic AI Pipeline for Cybersecurity Risk Assessment
 
-## Citation
 
-```
-A Hierarchical Agentic AI Pipeline for Cybersecurity Risk Assessment with Runtime Integrity Verification
-```
 
 This repository implements a complete hierarchical multi-agent system for automated cybersecurity risk assessment. The pipeline combines two parallel task-tier agents (vulnerability analysis and contextual awareness) with a supervisor-tier agent that performs integrity verification, confidence-weighted risk synthesis, and exact NIST SP 800-53 control recommendation via submodular set-coverage over a structured knowledge graph.
 
@@ -146,7 +142,7 @@ python experiments/cross_org_generalization.py   # Cross-Organization Generaliza
 ## File Structure
 
 ```
-ragagent-dummy/
+main/
 ├── src/
 │   ├── data_types.py              # Core dataclasses
 │   ├── bandit_policies.py         # Thompson Sampling, Discounted UCB, SW-UCB
@@ -205,13 +201,4 @@ ragagent-dummy/
 | κ (kappa) | 0.1 | FAIR implementation cost weight |
 | β_p | 0.2 | FAIR disruption penalty |
 
-## Results Summary (Table 4)
 
-| Method | Precision | Recall | F1 | AUC-ROC |
-|--------|-----------|--------|----|---------|
-| CVSS-Only | 0.712±0.018 | 0.681±0.022 | 0.696±0.019 | 0.743±0.016 |
-| EPSS-Only | 0.731±0.015 | 0.718±0.019 | 0.724±0.017 | 0.768±0.014 |
-| XGBoost | 0.798±0.021 | 0.783±0.024 | 0.790±0.022 | 0.841±0.018 |
-| Single-Agent LLM | 0.812±0.019 | 0.801±0.021 | 0.806±0.020 | 0.858±0.016 |
-| Flat Multi-Agent | 0.824±0.017 | 0.819±0.020 | 0.821±0.018 | 0.871±0.015 |
-| **Proposed Pipeline** | **0.863±0.014** | **0.851±0.017** | **0.857±0.015** | **0.912±0.012** |
