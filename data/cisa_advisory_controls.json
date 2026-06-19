@@ -1,0 +1,52 @@
+{
+  "CVE-2024-3400": {
+    "advisory_id": "AA24-105A",
+    "summary": "Palo Alto Networks PAN-OS command injection vulnerability in GlobalProtect feature",
+    "controls": ["SI-2", "SC-7", "AC-17", "CM-6", "SI-4"]
+  },
+  "CVE-2023-44487": {
+    "advisory_id": "AA23-283A",
+    "summary": "HTTP/2 Rapid Reset Attack enabling DDoS amplification",
+    "controls": ["SC-7", "SI-4", "SC-7(5)", "CA-7", "IR-4"]
+  },
+  "CVE-2023-20198": {
+    "advisory_id": "AA23-285A",
+    "summary": "Cisco IOS XE web UI authentication bypass leading to privilege escalation",
+    "controls": ["IA-2", "AC-2", "SI-2", "CM-7", "AC-17"]
+  },
+  "CVE-2022-30190": {
+    "advisory_id": "AA22-152A",
+    "summary": "Microsoft MSDT remote code execution via Office documents",
+    "controls": ["SI-3", "CM-7", "SC-7(11)", "AU-12", "IR-4"]
+  },
+  "CVE-2021-44228": {
+    "advisory_id": "AA21-356A",
+    "summary": "Apache Log4j2 remote code execution via JNDI lookup",
+    "controls": ["SI-2", "SI-3", "SC-7", "AU-2", "CM-8", "RA-5"]
+  },
+  "CVE-2020-1472": {
+    "advisory_id": "AA20-283A",
+    "summary": "Microsoft Netlogon privilege escalation via cryptographic flaw",
+    "controls": ["IA-5", "SC-8", "SI-2", "AU-6", "AC-2"]
+  },
+  "CVE-2023-4966": {
+    "advisory_id": "AA23-325A",
+    "summary": "Citrix NetScaler ADC buffer-related unauthenticated information disclosure",
+    "controls": ["SC-28", "SC-8", "AC-17", "SI-4", "CM-6"]
+  },
+  "CVE-2023-34362": {
+    "advisory_id": "AA23-158A",
+    "summary": "Progress MOVEit Transfer SQL injection enabling data exfiltration",
+    "controls": ["SI-2", "SC-7", "AU-12", "IR-4", "RA-5"]
+  },
+  "CVE-2022-26134": {
+    "advisory_id": "AA22-158A",
+    "summary": "Atlassian Confluence unauthenticated remote code execution via OGNL injection",
+    "controls": ["SI-2", "SC-7", "CM-6", "AC-3", "SI-3"]
+  },
+  "CVE-2022-1388": {
+    "advisory_id": "AA22-138B",
+    "summary": "F5 BIG-IP iControl REST authentication bypass allowing arbitrary command execution",
+    "controls": ["IA-2", "AC-2", "SI-2", "SC-7(5)", "CM-6"]
+  }
+}

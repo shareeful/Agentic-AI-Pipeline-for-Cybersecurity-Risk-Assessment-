@@ -1,0 +1,22 @@
+[
+  {"id": "D3-NTA", "name": "Network Traffic Analysis", "description": "Analyzing network traffic to detect anomalies and malicious patterns"},
+  {"id": "D3-PA", "name": "Protocol Analysis", "description": "Detailed inspection of network protocols to identify malicious use"},
+  {"id": "D3-OAM", "name": "Outbound Traffic Filtering", "description": "Filtering outbound network connections to restrict exfiltration"},
+  {"id": "D3-NI", "name": "Network Isolation", "description": "Isolating network segments to prevent lateral movement"},
+  {"id": "D3-DNSAL", "name": "DNS Allowlisting", "description": "Permitting only approved DNS resolutions to prevent C2 communication"},
+  {"id": "D3-FRDDP", "name": "File Removal", "description": "Automated removal of malicious or unauthorized files"},
+  {"id": "D3-SDM", "name": "Script Execution Analysis", "description": "Monitoring and controlling execution of scripts in the environment"},
+  {"id": "D3-UAP", "name": "User Account Permissions", "description": "Managing and restricting user account permissions to minimize attack surface"},
+  {"id": "D3-FA", "name": "File Analysis", "description": "Analyzing files for malicious content before execution or storage"},
+  {"id": "D3-SU", "name": "Software Update", "description": "Keeping software updated to patch known vulnerabilities"},
+  {"id": "D3-CSA", "name": "Credential Storage Analysis", "description": "Monitoring and protecting credential stores from unauthorized access"},
+  {"id": "D3-IDA", "name": "Identity Analytics", "description": "Analyzing identity and authentication patterns to detect anomalies"},
+  {"id": "D3-DA", "name": "Dynamic Analysis", "description": "Executing code in a controlled environment to observe behavior"},
+  {"id": "D3-FCA", "name": "File Content Analysis", "description": "Scanning file content for malicious patterns"},
+  {"id": "D3-HBPI", "name": "Hardware-Based Process Isolation", "description": "Using hardware features to isolate processes from each other"},
+  {"id": "D3-PCSV", "name": "Process Code Segment Verification", "description": "Verifying integrity of process code segments to detect injection"},
+  {"id": "D3-SCF", "name": "System Call Filtering", "description": "Restricting system calls available to processes"},
+  {"id": "D3-SAOR", "name": "Scheduled Job Analysis", "description": "Monitoring scheduled tasks and jobs for unauthorized additions"},
+  {"id": "D3-ALM", "name": "Alert Management", "description": "Collecting and triaging security alerts from multiple sources"},
+  {"id": "D3-AM", "name": "Active Monitoring", "description": "Continuously monitoring systems and networks for threats"}
+]

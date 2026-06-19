@@ -1,0 +1,964 @@
+{
+  "vulnerabilities": [
+    {
+      "cve": {
+        "id": "CVE-2024-3400",
+        "published": "2024-04-12T08:15:00.000",
+        "lastModified": "2024-04-20T14:22:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "A command injection vulnerability in the GlobalProtect feature of Palo Alto Networks PAN-OS software for specific PAN-OS versions and distinct feature configurations may enable an unauthenticated attacker to execute arbitrary code with root privileges on the firewall. Fixes for PAN-OS 10.2, PAN-OS 11.0, and PAN-OS 11.1 are in development and are expected to be released by April 14, 2024."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 10.0,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "CHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-78"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://security.paloaltonetworks.com/CVE-2024-3400",
+            "source": "psirt@paloaltonetworks.com"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2023-44487",
+        "published": "2023-10-10T14:15:00.000",
+        "lastModified": "2023-11-05T09:30:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "The HTTP/2 protocol allows a denial of service (server resource consumption) because request cancellation can reset many streams quickly, as exploited in the wild in August through October 2023. This is known as the Rapid Reset Attack. Affected implementations include nginx, Apache httpd, Microsoft IIS, Cloudflare, and many others."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 7.5,
+                "baseSeverity": "HIGH",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "NONE",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-400"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://www.kb.cert.org/vuls/id/228641",
+            "source": "cert@cert.org"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2023-23397",
+        "published": "2023-03-14T17:15:00.000",
+        "lastModified": "2023-04-11T21:15:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Microsoft Outlook Elevation of Privilege Vulnerability. An attacker who successfully exploited this vulnerability could access a user's Net-NTLMv2 hash which could be used to authenticate as a victim in an NTLM relay attack. The attacker could exploit this vulnerability by sending a specially crafted email which triggers automatically when it is retrieved and processed by the Outlook client. No user interaction is required."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 9.8,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-294"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-23397",
+            "source": "secure@microsoft.com"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2023-20198",
+        "published": "2023-10-16T16:15:00.000",
+        "lastModified": "2023-11-01T12:30:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "A vulnerability in the web UI feature of Cisco IOS XE Software when exposed to the internet or to untrusted networks could allow an unauthenticated, remote attacker to create an account on an affected system with privilege level 15 access. The attacker can then use that account to gain control of the affected system. This vulnerability is actively being exploited in the wild."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 10.0,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "CHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-306"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxe-webui-privesc-j22SaA4z",
+            "source": "psirt@cisco.com"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2022-30190",
+        "published": "2022-06-01T20:15:00.000",
+        "lastModified": "2022-07-15T18:45:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Microsoft Windows Support Diagnostic Tool (MSDT) Remote Code Execution Vulnerability, also known as Follina. A remote code execution vulnerability exists when MSDT is called using the URL protocol from a calling application such as Word. An attacker who successfully exploits this vulnerability can run arbitrary code with the privileges of the calling application."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 7.8,
+                "baseSeverity": "HIGH",
+                "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+                "attackVector": "LOCAL",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "REQUIRED",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-610"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-30190",
+            "source": "secure@microsoft.com"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2022-26134",
+        "published": "2022-06-03T18:15:00.000",
+        "lastModified": "2022-07-25T10:15:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "In affected versions of Confluence Server and Data Center, an OGNL injection vulnerability exists that would allow an unauthenticated attacker to execute arbitrary code on a Confluence Server or Data Center instance. The affected versions are from 1.3.0 before 7.4.17, from 7.13.0 before 7.13.7, from 7.14.0 before 7.14.3, from 7.15.0 before 7.15.2, from 7.16.0 before 7.16.4, from 7.17.0 before 7.17.4, and from 7.18.0 before 7.18.1."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 10.0,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "CHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-74"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://confluence.atlassian.com/doc/confluence-security-advisory-2022-06-02-1130377146.html",
+            "source": "security@atlassian.com"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2022-1388",
+        "published": "2022-05-05T17:15:00.000",
+        "lastModified": "2022-06-10T09:15:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "On F5 BIG-IP 16.1.x versions prior to 16.1.2.2, 15.1.x versions prior to 15.1.5.1, 14.1.x versions prior to 14.1.4.6, 13.1.x versions prior to 13.1.5, and all 12.1.x and 11.6.x versions, undisclosed requests may bypass iControl REST authentication. This vulnerability allows unauthenticated attackers with network access to the BIG-IP system through the management port to execute arbitrary system commands, create or delete files, or disable services."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 9.8,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-306"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://support.f5.com/csp/article/K23605346",
+            "source": "f5sirt@f5.com"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2021-44228",
+        "published": "2021-12-10T10:15:00.000",
+        "lastModified": "2022-02-17T15:15:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Apache Log4j2 2.0-beta9 through 2.15.0 (excluding security releases 2.12.2, 2.12.3, and 2.3.1) JNDI features used in configuration, log messages, and parameters do not protect against attacker controlled LDAP and other JNDI related endpoints. An attacker who can control log messages or log message parameters can execute arbitrary code loaded from LDAP servers when message lookup substitution is enabled. This vulnerability is known as Log4Shell."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 10.0,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "CHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-502"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://logging.apache.org/log4j/2.x/security.html",
+            "source": "security@apache.org"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2021-26084",
+        "published": "2021-08-30T07:15:00.000",
+        "lastModified": "2021-10-18T12:15:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "In affected versions of Confluence Server and Data Center, an OGNL injection vulnerability exists that would allow an unauthenticated attacker to execute arbitrary code on a Confluence Server or Data Center instance. The affected versions are before version 6.13.23, from version 6.14.0 before 7.4.11, from version 7.5.0 before 7.11.6, and from version 7.12.0 before 7.12.5."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 9.8,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-74"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://confluence.atlassian.com/doc/confluence-security-advisory-2021-08-25-1077906215.html",
+            "source": "security@atlassian.com"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2021-34523",
+        "published": "2021-07-14T18:15:00.000",
+        "lastModified": "2021-10-07T11:15:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Microsoft Exchange Server Elevation of Privilege Vulnerability, part of the ProxyShell exploit chain. This vulnerability allows an attacker with low privileges to elevate to SYSTEM level on the Exchange Server by abusing the Exchange PowerShell backend. When chained with CVE-2021-34473 and CVE-2021-31207, it enables pre-authentication remote code execution."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 9.0,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "LOW",
+                "userInteraction": "NONE",
+                "scope": "CHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-287"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-34523",
+            "source": "secure@microsoft.com"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2020-1472",
+        "published": "2020-08-17T19:15:00.000",
+        "lastModified": "2021-03-16T14:15:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "An elevation of privilege vulnerability exists when an attacker establishes a vulnerable Netlogon secure channel connection to a domain controller, using the Netlogon Remote Protocol (MS-NRPC), also known as Zerologon. An attacker who successfully exploited this vulnerability could run a specially crafted application on a device on the network. To exploit this vulnerability, an attacker would need to use MS-NRPC to connect to a domain controller to obtain domain administrator access."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 10.0,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "CHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-330"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2020-1472",
+            "source": "secure@microsoft.com"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2020-0601",
+        "published": "2020-01-14T23:15:00.000",
+        "lastModified": "2020-02-20T15:15:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "A spoofing vulnerability exists in the way Windows CryptoAPI (Crypt32.dll) validates Elliptic Curve Cryptography (ECC) certificates, also known as CurveBall or ChainOfFools. An attacker could exploit this vulnerability by using a spoofed code-signing certificate to sign a malicious executable, making it appear the file was from a trusted, legitimate source. A man-in-the-middle attacker could also decrypt confidential information on user connections to the affected software."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 8.1,
+                "baseSeverity": "HIGH",
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "HIGH",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-295"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2020-0601",
+            "source": "secure@microsoft.com"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2023-4966",
+        "published": "2023-10-10T21:15:00.000",
+        "lastModified": "2023-11-15T10:30:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Sensitive information disclosure in NetScaler ADC and NetScaler Gateway when configured as a Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) or AAA virtual server. This vulnerability, known as Citrix Bleed, allows attackers to retrieve session tokens after the authentication and multifactor authentication (MFA) is complete, enabling attackers to bypass authentication controls."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 9.4,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "LOW"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-125"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://support.citrix.com/article/CTX579459/netscaler-adc-and-netscaler-gateway-security-bulletin-for-cve20234966-and-cve20234967",
+            "source": "secure@citrix.com"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2023-34362",
+        "published": "2023-06-02T15:15:00.000",
+        "lastModified": "2023-07-20T17:15:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "In Progress MOVEit Transfer before 2021.0.6 (13.0.6), 2021.1.4 (13.1.4), 2022.0.4 (14.0.4), 2022.1.5 (14.1.5), and 2023.0.1 (15.0.1), a SQL injection vulnerability has been found in the MOVEit Transfer web application that could allow an unauthenticated attacker to gain access to MOVEit Transfer's database. Depending on the database engine being used, an attacker may be able to infer information about the structure and contents of the database, execute SQL statements that alter or delete database elements, and in some cases execute operating system commands."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 9.8,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-89"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://community.progress.com/s/article/MOVEit-Transfer-Critical-Vulnerability-31May2023",
+            "source": "support@progress.com"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2024-21762",
+        "published": "2024-02-09T08:15:00.000",
+        "lastModified": "2024-03-01T14:22:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "An out-of-bounds write vulnerability in Fortinet FortiOS versions 7.4.0 through 7.4.2, 7.2.0 through 7.2.6, 7.0.0 through 7.0.13, 6.4.0 through 6.4.14, 6.2.0 through 6.2.15, 6.0 all versions in the SSL VPN web management interface may allow a remote unauthenticated attacker to execute arbitrary code or command via specially crafted HTTP requests."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 9.6,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "CHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "LOW"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-787"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://fortiguard.fortinet.com/psirt/FG-IR-24-015",
+            "source": "psirt@fortinet.com"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2024-27198",
+        "published": "2024-03-04T18:15:00.000",
+        "lastModified": "2024-03-20T11:30:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "In JetBrains TeamCity before 2023.11.4, authentication bypass allowing to perform admin actions is possible. An unauthenticated attacker can exploit this vulnerability to bypass authentication mechanisms in TeamCity and gain full administrative control of the TeamCity server, including the ability to execute arbitrary code. This vulnerability was discovered by Rapid7 researchers."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 9.8,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-288"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://www.jetbrains.com/privacy-security/issues-fixed/",
+            "source": "security@jetbrains.com"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2023-42793",
+        "published": "2023-09-19T16:15:00.000",
+        "lastModified": "2023-10-25T09:15:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "In JetBrains TeamCity before 2023.05.4, authentication bypass leading to remote code execution is possible. An unauthenticated attacker with HTTP(S) access to the TeamCity server can bypass authentication and achieve code execution on the server. The vulnerability was reported to be actively exploited by threat actors including APT29 (Cozy Bear) to compromise software supply chains."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 9.8,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-288"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://blog.jetbrains.com/teamcity/2023/09/critical-security-issue-affecting-teamcity-on-premises-update-to-2023-05-4-now/",
+            "source": "security@jetbrains.com"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2022-47966",
+        "published": "2023-01-18T18:15:00.000",
+        "lastModified": "2023-03-10T12:15:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Multiple Zoho ManageEngine products allow remote code execution due to use of Apache Santuario. This vulnerability is exploitable if SAML single-sign-on is enabled (or was ever previously enabled) for the ManageEngine product. An unauthenticated attacker can send a specially crafted SAML request to execute arbitrary code on the server. Affected products include ServiceDesk Plus, Password Manager Pro, PAM360, and others."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 9.8,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-287"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://www.manageengine.com/security/advisory/CVE/cve-2022-47966.html",
+            "source": "cve@mitre.org"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2021-21985",
+        "published": "2021-05-26T14:15:00.000",
+        "lastModified": "2021-07-20T16:15:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "The vSphere Client (HTML5) contains a remote code execution vulnerability due to lack of input validation in the Virtual SAN Health Check plug-in which is enabled by default in vCenter Server. A malicious actor with network access to port 443 may exploit this issue to execute commands with unrestricted privileges on the underlying operating system that hosts vCenter Server."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 9.8,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-20"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://www.vmware.com/security/advisories/VMSA-2021-0010.html",
+            "source": "security@vmware.com"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2020-5902",
+        "published": "2020-07-01T15:15:00.000",
+        "lastModified": "2020-09-10T11:15:00.000",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "In BIG-IP versions 15.0.0-15.1.0.3, 14.1.0-14.1.2.5, 13.1.0-13.1.3.3, 12.1.0-12.1.5.1, and 11.6.1-11.6.5.1, the Traffic Management User Interface (TMUI), also referred to as the Configuration utility, has a Remote Code Execution (RCE) vulnerability in undisclosed pages. An unauthenticated attacker with network access to the TMUI can execute arbitrary commands, create or delete files, disable services, and execute arbitrary Java code."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 9.8,
+                "baseSeverity": "CRITICAL",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-22"
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://support.f5.com/csp/article/K52145254",
+            "source": "f5sirt@f5.com"
+          }
+        ]
+      }
+    }
+  ]
+}

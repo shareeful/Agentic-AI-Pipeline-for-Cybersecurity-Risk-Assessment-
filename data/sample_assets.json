@@ -1,0 +1,83 @@
+[
+  {
+    "asset_id": "saas-web-01",
+    "profile_type": "saas_profile",
+    "network_zone": "internet-facing",
+    "business_criticality": 0.65,
+    "installed_software": ["nginx/1.24.0", "nodejs/20.0.0", "express/4.18.0", "react/18.2.0", "postgresql/15.0", "redis/7.0"],
+    "deployed_controls": ["AC-2", "AU-2", "SI-4", "SC-7"],
+    "patch_history": ["2024-01-15", "2024-02-20", "2024-03-10"]
+  },
+  {
+    "asset_id": "saas-api-02",
+    "profile_type": "saas_profile",
+    "network_zone": "dmz",
+    "business_criticality": 0.55,
+    "installed_software": ["python/3.11.0", "fastapi/0.100.0", "sqlalchemy/2.0.0", "pydantic/2.0.0", "celery/5.3.0"],
+    "deployed_controls": ["AC-3", "SC-8", "AU-12"],
+    "patch_history": ["2024-01-20", "2024-03-15"]
+  },
+  {
+    "asset_id": "saas-worker-03",
+    "profile_type": "saas_profile",
+    "network_zone": "internal",
+    "business_criticality": 0.40,
+    "installed_software": ["python/3.10.0", "celery/5.2.0", "redis/6.2.0", "boto3/1.28.0"],
+    "deployed_controls": ["AC-6", "CM-7"],
+    "patch_history": ["2024-02-01"]
+  },
+  {
+    "asset_id": "ent-dc-01",
+    "profile_type": "enterprise_profile",
+    "network_zone": "internal",
+    "business_criticality": 0.90,
+    "installed_software": ["windows-server-2022", "active-directory", "microsoft-exchange-2019", "iis/10.0"],
+    "deployed_controls": ["IA-2", "IA-2(1)", "AC-2", "AU-6", "SI-4", "SC-7", "CM-6"],
+    "patch_history": ["2024-01-09", "2024-02-13", "2024-03-12", "2024-04-09"]
+  },
+  {
+    "asset_id": "ent-app-02",
+    "profile_type": "enterprise_profile",
+    "network_zone": "dmz",
+    "business_criticality": 0.70,
+    "installed_software": ["apache-httpd/2.4.57", "tomcat/10.1.0", "java/17.0.0", "oracle-jdk/17"],
+    "deployed_controls": ["SC-7", "SC-7(5)", "SI-3", "AU-2"],
+    "patch_history": ["2024-01-15", "2024-03-20"]
+  },
+  {
+    "asset_id": "ent-db-03",
+    "profile_type": "enterprise_profile",
+    "network_zone": "internal",
+    "business_criticality": 0.85,
+    "installed_software": ["oracle-db/19c", "oracle-apex/22.0", "oracle-weblogic/14.0"],
+    "deployed_controls": ["AC-3", "SC-28", "AU-12", "RA-5", "CM-8"],
+    "patch_history": ["2024-01-20", "2024-02-25", "2024-04-01"]
+  },
+  {
+    "asset_id": "ot-plc-01",
+    "profile_type": "ot_ics_profile",
+    "network_zone": "internal",
+    "business_criticality": 0.95,
+    "installed_software": ["siemens-s7-1500", "wincc/7.5", "step7/5.7"],
+    "deployed_controls": ["SC-7", "AC-3"],
+    "patch_history": []
+  },
+  {
+    "asset_id": "ot-scada-02",
+    "profile_type": "ot_ics_profile",
+    "network_zone": "internal",
+    "business_criticality": 0.98,
+    "installed_software": ["ignition/8.1", "wonderware/2020", "windows-embedded-7"],
+    "deployed_controls": ["SC-7", "SC-4"],
+    "patch_history": ["2023-06-01"]
+  },
+  {
+    "asset_id": "ot-hmi-03",
+    "profile_type": "ot_ics_profile",
+    "network_zone": "internal",
+    "business_criticality": 0.88,
+    "installed_software": ["factorytalk/12.0", "rslogix-5000/33.0", "windows-10-ltsc"],
+    "deployed_controls": ["AC-6", "CM-6"],
+    "patch_history": ["2023-12-01"]
+  }
+]
